@@ -1,0 +1,355 @@
+{
+ "window": "48 h, days 59.5-61.5",
+ "tier1": 0,
+ "tier2": 26,
+ "economics": {
+  "margin_waterfall": [
+   [
+    "Baseline margin",
+    18.0
+   ],
+   [
+    "Lower mortality",
+    10.5
+   ],
+   [
+    "Shared LoRaWAN",
+    6.5
+   ],
+   [
+    "QR export premium",
+    5.5
+   ],
+   [
+    "Faster claims",
+    1.5
+   ]
+  ],
+  "final_margin": 42.0,
+  "mortality": {
+   "baseline": 32.0,
+   "with_coopguard": 19.8,
+   "relative_cut_pct": 38.1
+  },
+  "claim_days": {
+   "baseline": 45,
+   "with_coopguard": 1,
+   "relative_cut_pct": 97.8
+  },
+  "basis": "Assumed inputs, not simulation findings"
+ },
+ "ledger": [
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 21,
+   "step": 38,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "8178bf7b9d31ce3a27a0"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 32,
+   "step": 38,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "6eabbd9460c7cc6d0589"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 28,
+   "step": 39,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "a359070c9cf88563c931"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 7,
+   "step": 41,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "338d3f452c98c59398c0"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 20,
+   "step": 41,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "4d80e70313e85937d234"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 6,
+   "step": 43,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "44766670bab46b2213b2"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 37,
+   "step": 43,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "fcb9cd7e204720b0a32f"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 36,
+   "step": 44,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "a71dfe932f2a63caea0d"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 35,
+   "step": 45,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "b18c2538e0263d254d52"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 8,
+   "step": 46,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "0d708597644b27e75bfa"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 24,
+   "step": 46,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "4acfb49093661b15905d"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 27,
+   "step": 47,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "e5300a3dd9497d07e551"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 15,
+   "step": 49,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "593e815e59a8d8649fbf"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 13,
+   "step": 51,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "bec0c768396906794ffd"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 45,
+   "step": 52,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "54171e05dd88fb105acd"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 34,
+   "step": 53,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "b1b7b2495f4d2d0661b0"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 48,
+   "step": 53,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "62e70fecbdfff1f41768"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 4,
+   "step": 56,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "f2893bf86f9ecb667897"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 41,
+   "step": 56,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "27e657139cdeb6eca27c"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 16,
+   "step": 67,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "408997bcb9eb13cc1dc3"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 30,
+   "step": 133,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "9112333746c16694814c"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 17,
+   "step": 143,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "46cfea1b367c4903a692"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 39,
+   "step": 143,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "02fe53871af29d760cc5"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 38,
+   "step": 156,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "c66aa3f5503cc1687a4c"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 43,
+   "step": 162,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "6b594f99b4159b29c21b"
+  },
+  {
+   "fn": "ExecuteTier2ParametricPayout",
+   "pond": 10,
+   "step": 166,
+   "amount": 150000,
+   "endorsers": [
+    "Cooperative",
+    "Directorate",
+    "Insurer"
+   ],
+   "hash": "89fa4d2394c50404db8a"
+  }
+ ]
+}
